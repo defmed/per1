@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>أفضل النصائح الصحية لعام 2025</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f9f9f9;
+            margin: 0;
+            padding: 0;
+            direction: rtl;
+            text-align: right;
+            color: #333;
+        }
+        .container {
+            max-width: 600px;
+            margin: 40px auto;
+            background-color: white;
+            border-radius: 8px;
+            padding: 30px 40px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #27ae60;
+        }
+        p {
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #27ae60;
+            color: white;
+            padding: 14px 28px;
+            font-size: 18px;
+            text-decoration: none;
+            border-radius: 6px;
+            transition: background-color 0.3s ease;
+        }
+        .btn:hover {
+            background-color: #219150;
+        }
+        footer {
+            margin-top: 40px;
+            font-size: 14px;
+            color: #999;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>أفضل 5 نصائح صحية يجب أن تعرفها في 2025!</h1>
+        <p>هل تبحث عن طرق سهلة لتحسين صحتك وزيادة نشاطك اليومي؟ في هذا الدليل المجاني، سنشارك معك أفضل النصائح التي أثبتت فعاليتها في تحسين نمط الحياة.</p>
+        <p>✓ نصائح غذائية مبسطة<br>
+           ✓ تمارين يومية بسيطة<br>
+           ✓ طرق لتحسين جودة النوم<br>
+           ✓ نصائح للحفاظ على طاقتك طوال اليوم</p>
+        <a href="https://www.yoursite.com/offer" class="btn" target="_blank" rel="noopener">احصل على الدليل الآن</a>
+        <footer>
+            &copy; 2025 جميع الحقوق محفوظة
+        </footer>
+    </div>
+</body>
+</html>
